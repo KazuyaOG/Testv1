@@ -1,0 +1,6 @@
+{
+  "name": "Modal Video Studio — iPad H100 Deployment Wizard",
+  "description": "iPad-optimized step-by-step deployment wizard, H100/H200 configurator, and $30 credit calculator for running Wan 2.2 14B and LTX-2.5 on Modal.com.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
